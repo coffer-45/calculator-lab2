@@ -3,9 +3,10 @@
 
 class Calculator
 {
-    public:
-        int Add (int, int);
-        int Sub (int, int);
+public:
+    int Add (int, int);
+    int Sub (int, int);
+    int Mul (int, int);   
 };
 
-#endif//CALCULATOR_H
+#endif // CALCULATOR_H
